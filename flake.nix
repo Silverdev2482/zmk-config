@@ -22,7 +22,7 @@
         board = "nice_nano_v2";
         shield = "silverdactyl_%PART%";
 
-        zephyrDepsHash = "sha256-yRzN+df/kzHEOWTiQLRLsPNRBDM4fV5qmLa6SevYKxc=";
+        zephyrDepsHash = "sha256-ZijRkEyeBeraqEv4dT4Rr9M97YKov591IHKW7WZtwj4=";
 
         meta = {
           description = "ZMK firmware";
